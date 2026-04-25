@@ -1,0 +1,17 @@
+# Build artifacts
+goldbach_verifier
+*.o
+*.exe
+
+# Sample output
+thread0_samples.csv
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
