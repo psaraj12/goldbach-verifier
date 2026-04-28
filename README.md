@@ -4,7 +4,7 @@ A high-performance Goldbach conjecture verifier that checks every even number in
 
 ## Results
 
-- **500 billion** even numbers verified at 10^18 in **40 minutes**
+- **500 billion** even numbers verified at 10^18 in **40 minutes** on Intel i5-1235U (4P + 8E cores, 16GB RAM)
 - **206 M/s** throughput on a laptop (Intel i5-1235U, 12 threads)
 - **99.99% QHot cache hit rate** — only 0.004 sieve probes per N on average
 - **Zero failures** across all tested ranges
