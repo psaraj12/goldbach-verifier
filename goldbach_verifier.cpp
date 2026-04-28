@@ -197,7 +197,7 @@ int main(int argc, char** argv) {
 
     if (start & 1ULL) ++start;
     if (end & 1ULL) --end;
-
+    if (start < 6) start = 6;//avoids unwanted branches to be handled for N =4
     if (start > end) {
         cerr << "Invalid range after even adjustment.\n";
         return 1;
